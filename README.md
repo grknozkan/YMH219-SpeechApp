@@ -129,7 +129,7 @@ YMH219-SpeechApp/
 
 ### Gereksinimler
 - **İşletim Sistemi:** Windows 10 veya Windows 11 (64-bit)
-- **.NET SDK:** .NET 8.0 SDK, .NET 9.0 SDK veya .NET 10.0 SDK
+- **.NET SDK:** .NET 10.0 SDK (`src/SpeechApp/SpeechApp.csproj` hedefi: `net10.0-windows`)
 - **Geliştirme Ortamı (İsteğe bağlı):** Visual Studio 2022 veya Visual Studio Code
 
 ### Adım 1: Depoyu Klonlayın

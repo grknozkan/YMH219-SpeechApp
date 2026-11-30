@@ -43,7 +43,8 @@ Mikrofon yönetimi, canlı konuşma algılama alanı, zaman damgalı tanıma ge�
 
 ### 3. Proje & Öğrenci Bilgisi Ekranı
 Mimari tasarım, OOP katmanları, kullanılan teknolojiler ve öğrenci bilgileri:
-![Hakkında Ekranı](screenshots/03_about_student.png)
+![Hakkında Ekranı](<img width="961" height="653" alt="image" src="https://github.com/user-attachments/assets/ae9b298e-4197-47fb-8552-8ec6f1919362" />
+)
 
 ---
 

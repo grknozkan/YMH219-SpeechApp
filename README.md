@@ -39,7 +39,7 @@ Metin alanı, ses seçim listesi, hız/seviye ayar sürgüleri, anlık okuma gö
 
 ### 2. Speech-to-Text (Sesten Metne) Ekranı
 Mikrofon yönetimi, canlı konuşma algılama alanı, zaman damgalı tanıma geçmişi ve simülasyon test paneli:
-![Speech-to-Text Ekranı](screenshots/02_stt_main.png)
+![Speech-to-Text Ekranı](screenshots/01_stt_main.png)
 
 ### 3. Proje & Öğrenci Bilgisi Ekranı
 Mimari tasarım, OOP katmanları, kullanılan teknolojiler ve öğrenci bilgileri:
